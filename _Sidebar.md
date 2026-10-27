@@ -1,5 +1,5 @@
 ## Table of contents:
-- Microservices
+- Endpoints
   - [API Gateway](https://github.com/JulianYaniez/Arqui-web/wiki/API-Gateway-(Endpoints))
   - [Identity](https://github.com/JulianYaniez/Arqui-web/wiki/Identity-(Endpoints))
   - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-(Endpoints))
