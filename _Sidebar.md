@@ -11,3 +11,4 @@
   - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-(US))
   - [Ticketing](https://github.com/JulianYaniez/Arqui-web/wiki/Ticketing-(US))
   - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-(US))
+  - [Payment](https://github.com/JulianYaniez/Arqui-web/wiki/Payment-(US))
