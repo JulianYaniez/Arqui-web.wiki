@@ -1,4 +1,5 @@
 ## Table of contents:
+- [Definition of Done](https://github.com/JulianYaniez/Arqui-web/wiki/Definition-of-Done-(DoD))
 - Endpoints
   - [API Gateway](https://github.com/JulianYaniez/Arqui-web/wiki/API-Gateway-(Endpoints))
   - [Identity](https://github.com/JulianYaniez/Arqui-web/wiki/Identity-(Endpoints))
