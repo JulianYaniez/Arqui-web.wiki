@@ -1,1 +1,1 @@
-<img width="877" height="891" alt="Ticketing_ED drawio" src="https://github.com/user-attachments/assets/e85605ec-f764-4050-8567-1de98ed1f12f" />
+<img width="877" height="492" alt="Ticketing_ED drawio" src="https://github.com/user-attachments/assets/dd08315f-4630-4e05-8d6f-5cf77115af73" />
