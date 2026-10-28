@@ -5,8 +5,8 @@ This document outlines the mandatory technical requirements and workflow rules t
 ### 1. Git & Branching Strategy
 * **No direct commits:** Never push directly to the `tpe_final` branch. All changes must go through a Pull Request.
 * **Branch naming:** Always isolate your work by creating a new branch originating from `tpe_final`. 
-  * Use `feature/<kebab-case-description>` for new requirements.
-  * Use `fix/<kebab-case-description>` for bug resolutions.
+  * Use `feature/<us-code>-<kebab-case-description>` for new requirements.
+  * Use `fix/<us-code>-<kebab-case-description>` for bug resolutions.
   * *Example:* `git checkout -b feature/venue-crud tpe_final`
 
 ### 2. Commit Message Conventions
