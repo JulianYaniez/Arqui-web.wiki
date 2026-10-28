@@ -20,3 +20,11 @@
   - [Ticketing](https://github.com/JulianYaniez/Arqui-web/wiki/Ticketing-(US))
   - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-(US))
   - [Payment](https://github.com/JulianYaniez/Arqui-web/wiki/Payment-(US))
+
+---
+
+### Diagrams 
+#### Entity Diagram 
+  - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
+  - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
+  - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
