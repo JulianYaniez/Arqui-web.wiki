@@ -11,7 +11,7 @@ sequenceDiagram
     Client->>Gateway: POST /reservations (eventId, sectorId, seats)
     Gateway->>Ticketing: Routes request with X-User-Id
     
-    rect rgb(240, 248, 255)
+    rect rgba(240, 248, 255, 0.1)
         Note over Ticketing: Concurrency Control (Optimistic Locking)
         Ticketing->>Ticketing: Verifies availability and version
         Ticketing->>Ticketing: UPDATE status = LOCKED_TEMPORARY (TTL 10 min)
