@@ -30,3 +30,4 @@
   - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-ED)
   - [Identity](https://github.com/JulianYaniez/Arqui-web/wiki/Identity-ED)
   - [Payment](https://github.com/JulianYaniez/Arqui-web/wiki/Payment-ED)
+### [Communication Diagram](https://github.com/JulianYaniez/Arqui-web/wiki/Communication_Diagram)
