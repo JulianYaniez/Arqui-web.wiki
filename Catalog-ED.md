@@ -1,1 +1,1 @@
-<img width="877" height="712" alt="Catalog_ED drawio" src="https://github.com/user-attachments/assets/5e53f872-0c10-4e14-956c-451042caf51b" />
+<img width="877" height="712" alt="Catalog_ED drawio" src="https://github.com/user-attachments/assets/289601eb-863a-4d5f-acec-f8b855fb32cd" />
