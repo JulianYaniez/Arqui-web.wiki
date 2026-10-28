@@ -26,5 +26,7 @@
 ### Diagrams 
 #### Entity Diagram 
   - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
-  - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
-  - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
+  - [Ticketing](https://github.com/JulianYaniez/Arqui-web/wiki/Ticketing-ED)
+  - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-ED)
+  - [Identity](https://github.com/JulianYaniez/Arqui-web/wiki/Identity-ED)
+  - [Payment](https://github.com/JulianYaniez/Arqui-web/wiki/Payment-ED)
