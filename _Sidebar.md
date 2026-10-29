@@ -31,4 +31,4 @@
   - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-ED)
   - [Identity](https://github.com/JulianYaniez/Arqui-web/wiki/Identity-ED)
   - [Payment](https://github.com/JulianYaniez/Arqui-web/wiki/Payment-ED)
-### [Sequence Diagram](https://github.com/JulianYaniez/Arqui-web/wiki/Sequence_Diagram)
+#### [Sequence Diagram](https://github.com/JulianYaniez/Arqui-web/wiki/Sequence_Diagram)
