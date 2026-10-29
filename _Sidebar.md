@@ -24,7 +24,8 @@
 ---
 
 ### Diagrams 
-#### Entity Diagram 
+#### [Module Diagram](https://github.com/JulianYaniez/Arqui-web/wiki/Module_Diagram)
+#### Entity Diagrams
   - [Catalog](https://github.com/JulianYaniez/Arqui-web/wiki/Catalog-ED)
   - [Ticketing](https://github.com/JulianYaniez/Arqui-web/wiki/Ticketing-ED)
   - [Management](https://github.com/JulianYaniez/Arqui-web/wiki/Management-ED)
