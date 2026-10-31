@@ -24,6 +24,6 @@ This document outlines the mandatory technical requirements and workflow rules t
 
 ### 4. API & Code Quality Standards
 * **RESTful compliance:** Endpoints must adhere to REST principles and strictly match the agreed OpenAPI (Swagger) contracts (exact paths, HTTP methods, request parameters, and HTTP status codes like 200, 201, 400, 404).
-* **Input validation:** All incoming request payloads (DTOs) must be validated using Jakarta annotations (e.g., `@NotNull`, `@NotBlank`, `@Min`). Controllers must intercept and handle validation failures gracefully.
+* **Input validation:** All incoming request payloads (DTOs) must be validated, either on the incoming DTO, or within Entity's own construction.
 * **Standardized exceptions:** Do not return raw stack traces to the client. Domain and validation errors must be intercepted by the `GlobalExceptionHandler`, returning the agreed-upon standardized error JSON.
 * **Architectural boundaries:** Package-by-feature encapsulation must be respected. No cross-repository injections (e.g., `TicketService` cannot directly access `ReservationRepository`).
