@@ -1,1 +1,3 @@
-<img width="1012" height="492" alt="Module_Diagram drawio" src="https://github.com/user-attachments/assets/5a5c095f-7345-47b3-86dc-857aec87fddf" />
+
+<img width="1012" height="492" alt="Module_Diagram drawio(1)" src="https://github.com/user-attachments/assets/72303314-4748-4bd6-ad87-bb2d2b23191d" />
+
