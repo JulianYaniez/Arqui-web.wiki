@@ -1,1 +1,1 @@
-<img width="877" height="492" alt="Management_ED drawio" src="https://github.com/user-attachments/assets/6002e904-cfa0-432a-8f0e-7cb7458a55f7" />
+<img width="997" height="492" alt="Management_ED drawio" src="https://github.com/user-attachments/assets/8645dfea-e235-43ec-8316-a0b6a67516fe" />
